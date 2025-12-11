@@ -1,0 +1,120 @@
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f4f7f6;
+    color: #333;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: #00796b; /* Warna tema laut */
+    color: white;
+    padding: 20px 0;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2em;
+}
+
+header p {
+    margin-top: 5px;
+    font-style: italic;
+}
+
+main, #results {
+    max-width: 900px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+}
+
+.question-block {
+    margin-bottom: 25px;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    transition: background-color 0.3s;
+}
+
+.question-title {
+    font-weight: bold;
+    margin-bottom: 15px;
+    font-size: 1.1em;
+    color: #004d40;
+}
+
+.option-label {
+    display: block;
+    margin-bottom: 10px;
+    padding: 10px;
+    background-color: #f9f9f9;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.option-label:hover {
+    background-color: #e0f2f1;
+}
+
+/* Menyembunyikan radio button bawaan */
+input[type="radio"] {
+    margin-right: 10px;
+}
+
+/* Tombol Submit */
+#submit-button {
+    display: block;
+    width: 100%;
+    padding: 15px;
+    background-color: #009688;
+    color: white;
+    font-size: 1.2em;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 30px;
+    transition: background-color 0.3s;
+}
+
+#submit-button:hover {
+    background-color: #00796b;
+}
+
+/* Hasil */
+#results {
+    text-align: center;
+    border: 3px solid #009688;
+    padding: 30px;
+}
+
+#results h2 {
+    color: #009688;
+}
+
+#score, #percentage {
+    font-size: 1.8em;
+    font-weight: bold;
+    color: #d84315; /* Merah untuk penekanan */
+}
+
+.hidden {
+    display: none;
+}
+
+#results button {
+    margin-top: 20px;
+    padding: 10px 20px;
+    background-color: #4db6ac;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1em;
+}
